@@ -153,5 +153,5 @@ Open the local address shown by Streamlit, enter a question, and expand **View R
 
 ## License
 
-This repository does not currently include a license file. Add a license only if you have the rights to license all included project contents.
+MIT LICENSE
 
