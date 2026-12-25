@@ -95,7 +95,7 @@ RUStudentAssist/
 You need Python 3.10 or later and a Groq API key.
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/RUStudentAssist.git
+git clone https://github.com/ssaumz/RUStudentAssist.git
 cd RUStudentAssist
 python -m venv .venv
 ```
